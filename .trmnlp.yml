@@ -6,6 +6,11 @@ watch:
 
 custom_fields:
   api_key: "{{env.NS_API_KEY}}"
-  station_code: ehv
+  station_code: rtd
   mode: departures
   language: en
+  # Only direct trains to these stations (origins on the arrivals board). Remove the
+  # list, or use station_code: ehv without it, to preview the regular board.
+  filter_station_codes:
+    - asd
+    - ut

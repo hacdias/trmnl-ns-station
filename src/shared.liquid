@@ -91,7 +91,9 @@
     {% endif %}
   {% endif %}
   <span class="title">{{ board_title }}</span>
-  {% if disruptions and disruptions > 0 %}
+  {% if filter_label and filter_label != '' %}
+    <span class="instance">{{ filter_label | escape }}</span>
+  {% elsif disruptions and disruptions > 0 %}
     {% if language == 'nl' %}
       {% if disruptions == 1 %}
         {% assign disruption_text = '1 Storing' %}
